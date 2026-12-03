@@ -71,4 +71,4 @@ To update ZMK, change `revision:` in `config/west.yml` and the `@<sha>` in `.git
 - Use the ASCII art in each layer definition to identify key positions before making changes.
 - Each layer has a `display-name` (shown in ZMK Studio and on displays). Give new layers one too.
 - A commented-out blank layer template is at the bottom of the keymap file — use it when adding new layers.
-- Bluetooth profiles in the FNS layer use `&bt BT_SEL N` with N from 1–5.
+- Bluetooth profiles in the FNS layer use `&bt BT_SEL N` with N from 0–4. `BT_SEL` counts from 0, so the key labeled "BT 1" binds `BT_SEL 0`. ZMK has 5 profiles by default, so `BT_SEL 5` is out of range.
