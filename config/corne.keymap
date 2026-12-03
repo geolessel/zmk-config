@@ -117,9 +117,10 @@
 //  MUTE*: use as a canary to make sure you can get to this layer
 //  BOOT, RESET: act only on the half that is pressed, so each half has its own
 //  SOFTOFF: hold 1 s to turn both halves fully off; press each half's reset button to turn on
+//  BT N: binds BT_SEL N-1, because BT_SEL profile numbers start at 0
     &bootloader  &trans        &trans        &trans        &trans  &bt BT_CLR  &kp C_MUTE  &trans  &trans  &trans  &trans  &bootloader
-    &sys_reset   &bt BT_SEL 4  &bt BT_SEL 5  &trans        &trans  &trans      &trans      &trans  &trans  &trans  &trans  &sys_reset
-    &soft_off    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &trans  &trans      &trans      &trans  &trans  &trans  &trans  &trans
+    &sys_reset   &bt BT_SEL 3  &bt BT_SEL 4  &trans        &trans  &trans      &trans      &trans  &trans  &trans  &trans  &sys_reset
+    &soft_off    &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &trans  &trans      &trans      &trans  &trans  &trans  &trans  &trans
                                              &trans        &trans  &trans      &trans      &trans  &trans
       >;
     };
